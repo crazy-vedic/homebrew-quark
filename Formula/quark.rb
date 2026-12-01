@@ -4,21 +4,21 @@ class Quark < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/crazy-vedic/Quark/releases/download/v1.4.41/quark-darwin-arm64.tar.gz"
-      sha256 "03419d35178dd90a7c376b99111e653316a37ec145a5295ac7e68a1ad559c9b0"
+      url "https://github.com/crazy-vedic/Quark/releases/download/v1.4.42/quark-darwin-arm64.tar.gz"
+      sha256 "a85a3bedddb79388b06676863edc10d3bda88932737ea427956607c69db7192d"
     else
-      url "https://github.com/crazy-vedic/Quark/releases/download/v1.4.41/quark-darwin-amd64.tar.gz"
-      sha256 "ee701f1fd407f3f983476805c62e83c923d88a9a4bee5204a31c80aef530cf6c"
+      url "https://github.com/crazy-vedic/Quark/releases/download/v1.4.42/quark-darwin-amd64.tar.gz"
+      sha256 "4182d20536e7a887a3ef380080bcf56fc361a7532f10c62c4df21047abcec8da"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/crazy-vedic/Quark/releases/download/v1.4.41/quark-linux-arm64.tar.gz"
-      sha256 "6546bec2379ecf7310cfbf8aea5597b60c216ebf119a0499e6cf662993472769"
+      url "https://github.com/crazy-vedic/Quark/releases/download/v1.4.42/quark-linux-arm64.tar.gz"
+      sha256 "7482f62e0d30af36db4cf79a0fca759c5c48d6fb2d3ce101bce9da7c228a5ca2"
     else
-      url "https://github.com/crazy-vedic/Quark/releases/download/v1.4.41/quark-linux-amd64.tar.gz"
-      sha256 "defcbeb8e4ff8374f70ee4a4cc23b61b889089e091994e2d30623e1641e2995d"
+      url "https://github.com/crazy-vedic/Quark/releases/download/v1.4.42/quark-linux-amd64.tar.gz"
+      sha256 "c74eeb6f22ba49863c67d7a62fe60e6b56eb4f36b6a9699891900e05f6455bff"
     end
   end
 
